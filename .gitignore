@@ -1,0 +1,23 @@
+# todo-frontendend React
+todo-frontend/node_modules/
+todo-frontend/dist/
+todo-frontend/.env
+todo-frontend/.env.local
+
+# todo-backendend Node
+todo-backend/node_modules/
+todo-backend/.env
+
+# Uploads
+todo-backend/uploads/
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
